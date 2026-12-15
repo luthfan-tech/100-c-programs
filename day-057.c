@@ -1,4 +1,4 @@
-// Program 057 — Modular Euclidean GCD and LCM FunctionsProgram 057 — Modular Euclidean GCD and LCM Functions
+// Program 057 — Modular Euclidean GCD and LCM Functions
 
 #include <stdio.h>
 #include <limits.h>

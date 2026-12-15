@@ -1,4 +1,4 @@
-// Program 067 — Bubble Sort and Selection Sort
+// Program 066 — Bubble Sort and Selection Sort
 
 #include <stdio.h>
 #include <stdlib.h>
