@@ -1,2 +1,13 @@
+# Compiled binaries & object files
 *.exe
+*.out
+*.o
+*.obj
+
+# Editor & OS files
 .vscode/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env

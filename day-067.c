@@ -1,4 +1,4 @@
-// Program 068 — Insertion Sort and Merging Two Sorted Arrays
+// Program 067 — Insertion Sort and Merging Two Sorted Arrays
 
 #include <stdio.h>
 #include <stdlib.h>
