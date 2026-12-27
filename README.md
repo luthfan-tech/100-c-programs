@@ -1,6 +1,6 @@
 # 100 C Programs
 
-A progressive C programming practice repository covering fundamentals, control flow, patterns, functions, recursion, arrays, matrices, string algorithms, and file I/O (**93 / 100 programs currently completed**, `day-001.c` through `day-093.c`).
+A progressive C programming practice repository covering fundamentals, control flow, patterns, functions, recursion, arrays, matrices, string algorithms, file I/O, CLI utilities, and a mini database capstone (**100 / 100 programs completed**, `day-001.c` through `day-100.c`).
 
 ---
 
@@ -17,8 +17,7 @@ A progressive C programming practice repository covering fundamentals, control f
 | `day-061.c` – `day-070.c` | 1D arrays, linear/binary search, sorting, Kadane's algorithm, Dutch National Flag, dynamic buffers | Done |
 | `day-071.c` – `day-080.c` | 2D matrices (multiplication, transpose, spiral traversal, 90° rotation, staircase search, COO sparse matrix) | Done |
 | `day-081.c` – `day-090.c` | Safe string I/O, manual `<string.h>` primitives, palindrome/anagram, `strstr`, RLE, `strtoll`/`lltoa`, Caesar/XOR ciphers, dynamic `StringBuffer` workbench | Done |
-| `day-091.c` – `day-093.c` | Text file I/O (`wc` clone), binary block-buffered file copy, binary `struct` serialization with `fseek` | Done |
-| `day-094.c` – `day-100.c` | Remaining challenge programs | In progress |
+| `day-091.c` – `day-100.c` | Text file I/O (`wc` clone), binary block-buffered copy, binary `struct` serialization (`fseek`), CSV parser/exporter, `getopt_long` CLI parser, hexdump utility, INI config parser, timestamped logger, process-safe log analyzer, and mini database capstone | Done |
 
 ---
 
@@ -70,5 +69,5 @@ A progressive C programming practice repository covering fundamentals, control f
 ├── day-001.c
 ├── day-002.c
 ├── ...
-└── day-093.c
+└── day-100.c
 ```
